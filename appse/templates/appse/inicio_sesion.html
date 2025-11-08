@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% block titulo %}Inicio de sesion {% endblock %}
+{% block cuerpo %}
+    {% include 'header.html '%}
+    <h1>Portal de Inicio de Sesión</h1>
+    <p>
+        Bienvenido al Sistema de Gestión Escolar (SGE) de la Escuela DSVC. Ingresa a tu cuenta para acceder al portal de estudiantes, padres y docentes.
+    </p>
+    <p>
+        Aquí podrás consultar notas, ver el calendario de actividades, descargar materiales de estudio y comunicarte con los docentes.
+    </p>
+    
+    <hr>
+
+    <h2>Ingresa tus datos</h2>
+    
+    <form action="/login" method="POST">
+        <div>
+            <label for="usuario">Usuario o Correo:</label>
+            <br>
+            <input type="text" id="usuario" name="usuario">
+        </div>
+        <br>
+        <div>
+            <label for="clave">Contraseña:</label>
+            <br>
+            <input type="password" id="clave" name="clave">
+        </div>
+        <br>
+        <button type="submit">Ingresar</button>
+    </form>
+    
+    <br>
+    <a href="/recuperar-clave">¿Olvidaste tu contraseña?</a>
+    
+    <hr style="margin: 25px 0;">
+    
+    <h2>¿Aún no tienes cuenta?</h2>
+    <p>
+        Si eres un estudiante nuevo o padre de familia y aún no tienes tus datos de acceso, por favor acércate a la Secretaría Académica para que te sean suministrados. Por motivos de seguridad, la creación de cuentas no está habilitada al público general.
+    </p>
+    
+    {% include 'footer.html' %}
+{% endblock %}

@@ -1,0 +1,52 @@
+
+{% extends 'base.html' %}
+{% block titulo %}Contactanos{% endblock %}
+{% block cuerpo %}
+    {% include 'header.html '%}
+    <h1>Contáctanos</h1>
+    <p>
+        ¡Estamos aquí para ayudarte! Si tienes alguna pregunta o inquietud sobre nuestros programas, admisiones o cualquier otro tema, no dudes en comunicarte con nosotros a través de los siguientes canales.
+    </p>
+    
+    <h3>Información General de Contacto</h3>
+    <ul>
+        <li><strong>Línea Principal (PBX):</strong> (604) 123-4567</li>
+        <li><strong>Dirección:</strong> Calle Principal #12-34, Ciudad, País.</li>
+        <li><strong>Correo Electrónico General:</strong> info@escueladsvc.edu.co</li>
+    </ul>
+
+    <hr>
+
+    <h3>Contacto por Departamentos</h3>
+    <p>Para una atención más rápida, puedes dirigirte al departamento correspondiente:</p>
+    
+    <h4>Secretaría Académica</h4>
+    <p>Para certificados, notas y procesos académicos.</p>
+    <ul>
+        <li><strong>Teléfono:</strong> (604) 123-4567 Ext. 101</li>
+        <li><strong>Correo:</strong> secretaria.academica@escueladsvc.edu.co</li>
+    </ul>
+
+    <h4>Oficina de Admisiones</h4>
+    <p>Para información sobre cupos, matrículas y proceso de ingreso.</p>
+    <ul>
+        <li><strong>Teléfono:</strong> (604) 123-4568 Ext. 102</li>
+        <li><strong>Correo:</strong> admisiones@escueladsvc.edu.co</li>
+    </ul>
+
+    <h4>Tesorería</h4>
+    <p>Para pagos, facturación y asuntos financieros.</p>
+    <ul>
+        <li><strong>Teléfono:</strong> (604) 123-4569 Ext. 103</li>
+        <li><strong>Correo:</strong> tesoreria@escueladsvc.edu.co</li>
+    </ul>
+
+    <h3>Horarios de Atención</h3>
+    <p>Nuestra atención presencial y telefónica en oficinas administrativas es de:</p>
+    <ul>
+        <li>Lunes a Viernes: 7:30 a.m. a 12:00 m. y 1:00 p.m. a 4:30 p.m.</li>
+        <li>Sábados: No hay atención al público.</li>
+    </ul>
+
+    {% include 'footer.html' %}
+{% endblock %}

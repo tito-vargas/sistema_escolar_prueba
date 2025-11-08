@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto Light', sans-serif;
+    color: rgb(30, 188, 219);
+}
+
+body {
+    background: rgb(9, 0, 26);
+}
+
+h1 {
+    color: #0da9c4;
+    text-shadow: 2px 2px 5px rgb(204, 32, 32);
+    text-align: center;
+}
+
+nav {
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    list-style: none;
+    padding: 10px;
+    margin: 10px;
+}
+
+nav ul li a:hover { 
+    color: #222;
+    text-shadow: 11px 1px 2px whitesmoke;
+}
+
+footer {
+    position: absolute;
+    bottom: 40px;
+    width: 100%;
+    margin: 5px;
+    padding: 10px;
+    border-top: 1px solid rgb(171, 157, 131) ;
+    color: rgb( 171, 157, 131);
+    justify-content: center ;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+}
